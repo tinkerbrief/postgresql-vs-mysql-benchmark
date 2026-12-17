@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the original TinkerBrief article and identify source run IDs when reusing the measured results."
+title: "PostgreSQL vs MySQL: TinkerBrief ART-015 Benchmark"
+type: software
+authors:
+  - name: TinkerBrief
+url: "https://tinkerbrief.com/postgresql-vs-mysql/"
+repository-code: "https://github.com/tinkerbrief/postgresql-vs-mysql-benchmark"
+version: "0.1.0"
+license: MIT
