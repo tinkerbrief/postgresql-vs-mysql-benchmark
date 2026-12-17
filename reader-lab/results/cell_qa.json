@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "cell_rows": 54,
+  "total_cells": 24,
+  "issues": [],
+  "method": "Independent aggregation of raw-reconciled run summaries and class CSV; median is over run-level values."
+}

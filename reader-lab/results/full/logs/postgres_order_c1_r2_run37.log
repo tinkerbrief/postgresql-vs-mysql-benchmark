@@ -1,0 +1,9 @@
+2026/12/15 08:06:50.988276 warmup start engine=postgres workload=order concurrency=1 duration=20s
+2026/12/15 08:07:00.988939 measurement progress engine=postgres workload=order elapsed=10s
+2026/12/15 08:07:12.437200 measurement start engine=postgres workload=order concurrency=1 duration=1m0s
+2026/12/15 08:07:22.437269 measurement progress engine=postgres workload=order elapsed=10s
+2026/12/15 08:07:32.437346 measurement progress engine=postgres workload=order elapsed=20s
+2026/12/15 08:07:42.437314 measurement progress engine=postgres workload=order elapsed=30s
+2026/12/15 08:07:52.437314 measurement progress engine=postgres workload=order elapsed=40s
+2026/12/15 08:08:02.437380 measurement progress engine=postgres workload=order elapsed=50s
+2026/12/15 08:08:14.070642 measurement end engine=postgres workload=order status=completed success=42203 errors=0 throughput=703.38 ops/s

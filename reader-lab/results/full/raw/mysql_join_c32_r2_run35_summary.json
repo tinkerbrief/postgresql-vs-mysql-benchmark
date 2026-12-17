@@ -1,0 +1,80 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "mysql",
+  "server_version": "9.7.4",
+  "run_id": 35,
+  "repetition": 2,
+  "workload": "join",
+  "seed": 215147,
+  "concurrency": 32,
+  "isolation": "READ-COMMITTED",
+  "warmup_seconds": 20,
+  "warmup_counts": {
+    "join_aggregation": {
+      "started": 119645,
+      "successful_in_window": 119613,
+      "late_success": 32,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 60,
+  "actual_measurement_window_seconds": 60,
+  "shutdown_wait_ms": 7.582559,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T08:04:08.997376218Z",
+  "stopped_at_utc": "2026-12-15T08:05:08.997376218Z",
+  "status": "completed",
+  "classes": {
+    "join_aggregation": {
+      "counts": {
+        "started": 347985,
+        "successful_in_window": 347953,
+        "late_success": 32,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 347953
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 5.10262,
+        "p95_ms": 10.23967,
+        "p99_ms": 13.949344,
+        "min_ms": 0.397214,
+        "max_ms": 186.977205
+      },
+      "successful_ops_per_sec": 5799.216666666666
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 347985,
+      "successful_in_window": 347953,
+      "late_success": 32,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 347953
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 5.10262,
+      "p95_ms": 10.23967,
+      "p99_ms": 13.949344,
+      "min_ms": 0.397214,
+      "max_ms": 186.977205
+    },
+    "successful_ops_per_sec": 5799.216666666666
+  },
+  "write_integrity": {
+    "expected_committed_orders": 0,
+    "observed_orders": 0,
+    "observed_items": 0,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/full/raw/mysql_join_c32_r2_run35_events.csv.gz"
+}

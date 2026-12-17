@@ -1,0 +1,108 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "postgres",
+  "server_version": "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "run_id": 45,
+  "repetition": 2,
+  "workload": "mixed",
+  "seed": 215323,
+  "concurrency": 8,
+  "isolation": "read committed",
+  "warmup_seconds": 20,
+  "warmup_counts": {
+    "durable_order_transaction": {
+      "started": 45148,
+      "successful_in_window": 45141,
+      "late_success": 7,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    },
+    "point_read": {
+      "started": 103944,
+      "successful_in_window": 103943,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 60,
+  "actual_measurement_window_seconds": 60,
+  "shutdown_wait_ms": 2.265857,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T08:19:21.824320826Z",
+  "stopped_at_utc": "2026-12-15T08:20:21.824320826Z",
+  "status": "completed",
+  "classes": {
+    "durable_order_transaction": {
+      "counts": {
+        "started": 133901,
+        "successful_in_window": 133895,
+        "late_success": 6,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 133895
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 2.699897,
+        "p95_ms": 4.843141,
+        "p99_ms": 8.183116,
+        "min_ms": 1.124941,
+        "max_ms": 51.853951
+      },
+      "successful_ops_per_sec": 2231.5833333333335
+    },
+    "point_read": {
+      "counts": {
+        "started": 310974,
+        "successful_in_window": 310972,
+        "late_success": 2,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 310972
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 0.208733,
+        "p95_ms": 0.50983,
+        "p99_ms": 0.96185,
+        "min_ms": 0.062566,
+        "max_ms": 29.233925
+      },
+      "successful_ops_per_sec": 5182.866666666667
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 444875,
+      "successful_in_window": 444867,
+      "late_success": 8,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 444867
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 0.280414,
+      "p95_ms": 3.579041,
+      "p99_ms": 5.555017,
+      "min_ms": 0.062566,
+      "max_ms": 51.853951
+    },
+    "successful_ops_per_sec": 7414.45
+  },
+  "write_integrity": {
+    "expected_committed_orders": 133901,
+    "observed_orders": 133901,
+    "observed_items": 401703,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/full/raw/postgres_mixed_c8_r2_run45_events.csv.gz"
+}

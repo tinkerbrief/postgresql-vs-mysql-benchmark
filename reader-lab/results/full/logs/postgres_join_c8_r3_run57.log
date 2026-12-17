@@ -1,0 +1,9 @@
+2026/12/15 08:37:26.032040 warmup start engine=postgres workload=join concurrency=8 duration=20s
+2026/12/15 08:37:36.084088 measurement progress engine=postgres workload=join elapsed=10s
+2026/12/15 08:37:47.495929 measurement start engine=postgres workload=join concurrency=8 duration=1m0s
+2026/12/15 08:37:57.496064 measurement progress engine=postgres workload=join elapsed=10s
+2026/12/15 08:38:07.496019 measurement progress engine=postgres workload=join elapsed=20s
+2026/12/15 08:38:17.496164 measurement progress engine=postgres workload=join elapsed=30s
+2026/12/15 08:38:27.496088 measurement progress engine=postgres workload=join elapsed=40s
+2026/12/15 08:38:37.496021 measurement progress engine=postgres workload=join elapsed=50s
+2026/12/15 08:38:50.670761 measurement end engine=postgres workload=join status=completed success=885933 errors=0 throughput=14765.55 ops/s

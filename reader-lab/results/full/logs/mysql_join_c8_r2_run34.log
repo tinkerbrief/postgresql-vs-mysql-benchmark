@@ -1,0 +1,9 @@
+2026/12/15 08:02:16.569324 warmup start engine=mysql workload=join concurrency=8 duration=20s
+2026/12/15 08:02:26.577140 measurement progress engine=mysql workload=join elapsed=10s
+2026/12/15 08:02:37.884466 measurement start engine=mysql workload=join concurrency=8 duration=1m0s
+2026/12/15 08:02:47.884554 measurement progress engine=mysql workload=join elapsed=10s
+2026/12/15 08:02:57.884588 measurement progress engine=mysql workload=join elapsed=20s
+2026/12/15 08:03:07.884566 measurement progress engine=mysql workload=join elapsed=30s
+2026/12/15 08:03:17.884589 measurement progress engine=mysql workload=join elapsed=40s
+2026/12/15 08:03:27.884531 measurement progress engine=mysql workload=join elapsed=50s
+2026/12/15 08:03:40.006064 measurement end engine=mysql workload=join status=completed success=360521 errors=0 throughput=6008.68 ops/s

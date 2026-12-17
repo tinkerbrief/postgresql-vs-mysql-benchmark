@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "summaries": 16,
+  "recomputed_class_rows": 20,
+  "failures": [],
+  "runs": [
+    {
+      "file": "results/smoke-03/raw/mysql_join_c1_r1_run6_summary.json",
+      "raw_event_count": 18313,
+      "events_sha256": "53a43a22ee6e2cf92f5d183a40a83346be2f2af39b0cf4421c21a13202ffe7cf",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_join_c8_r1_run7_summary.json",
+      "raw_event_count": 58096,
+      "events_sha256": "17cfdf68657793819b0bd6f9c2ff53157aa2b07295901158921af17db0f03418",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_mixed_c1_r1_run14_summary.json",
+      "raw_event_count": 7150,
+      "events_sha256": "e4d19126a8653da4daf2322ff8621271fc8fc4ad92691bce83ce280a0deca144",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_mixed_c8_r1_run15_summary.json",
+      "raw_event_count": 26870,
+      "events_sha256": "fb8ce88d2522a25964432debc741490e165a4c6ca0a1c71c0b0b7fbe9754bb44",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_order_c1_r1_run10_summary.json",
+      "raw_event_count": 2593,
+      "events_sha256": "79d4f90989e5467ad811f0d7df0aebb692186ceb40caa3e2481c0ed96466e688",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_order_c8_r1_run11_summary.json",
+      "raw_event_count": 9675,
+      "events_sha256": "a5c1c9f9095712c8ed98bfb69a79d8ffaea191acad0715543a9dc92994f20b0f",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_point_c1_r1_run2_summary.json",
+      "raw_event_count": 36757,
+      "events_sha256": "62ae066e84136269d5ca7c3eaf12269797f46071668dd0739d59d1afc9a8a975",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/mysql_point_c8_r1_run3_summary.json",
+      "raw_event_count": 114433,
+      "events_sha256": "6faa72dd474292ebf0ee9be8bcdf3e96ed159ef2eb3e69b3dfb539cad7ba457b",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_join_c1_r1_run5_summary.json",
+      "raw_event_count": 36599,
+      "events_sha256": "65b4b33150f2a1bc9506c958a2a1cf87bc9c9d0e9f841ab46a28f84a1eef0fd4",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_join_c8_r1_run8_summary.json",
+      "raw_event_count": 116795,
+      "events_sha256": "a82e0c564de2e5dd059d1b0dde076329a596a6c463ad9d8fe3ced2410a0f94a4",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_mixed_c1_r1_run13_summary.json",
+      "raw_event_count": 18650,
+      "events_sha256": "b491ad8ee8c469d5c5055566800c1f0182c815b5c0ff9db25bb2dbf84f5fb6c1",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_mixed_c8_r1_run16_summary.json",
+      "raw_event_count": 73335,
+      "events_sha256": "a863fc11c06d7fd7829652ee8cb22efdce2c5ffaa72cb18915b4ea738285a7c4",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_order_c1_r1_run9_summary.json",
+      "raw_event_count": 6450,
+      "events_sha256": "caeaa8629d88fd455b3d1113477f17275e1a18c44572056e64b1d7f57dde7daa",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_order_c8_r1_run12_summary.json",
+      "raw_event_count": 25946,
+      "events_sha256": "5a6c06c13c97a24ad922076a94362ea687275a31c58f12a070fb78ddd850590c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_point_c1_r1_run1_summary.json",
+      "raw_event_count": 89983,
+      "events_sha256": "51d6ed5eb1ed25dab2236afc3724fef80e2050f975099140a205f9d3df59edb6",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/smoke-03/raw/postgres_point_c8_r1_run4_summary.json",
+      "raw_event_count": 331457,
+      "events_sha256": "5f413951e0251178c2cb8621dcf59860b79c63a4847aabe526c8e820c98a7a23",
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "csv": "../raw-art015/qa/smoke-03.csv"
+}

@@ -1,0 +1,34 @@
+{
+  "harness_version": "0.1.0",
+  "go_version": "go1.27.1",
+  "drivers": {
+    "github.com/go-sql-driver/mysql": "v1.10.2",
+    "github.com/jackc/pgx/v5": "v5.13.0"
+  },
+  "captured_at_utc": "2026-12-15T08:00:42.986552556Z",
+  "engine": "postgres",
+  "database": "art015_lab",
+  "server_version": "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "session_isolation": "read committed",
+  "settings": {
+    "archive_mode": "off",
+    "autovacuum": "on",
+    "autovacuum_max_workers": "3",
+    "autovacuum_naptime": "1min",
+    "checkpoint_completion_target": "0.9",
+    "checkpoint_timeout": "5min",
+    "default_transaction_isolation": "read committed",
+    "effective_cache_size": "4GB",
+    "effective_io_concurrency": "16",
+    "fsync": "on",
+    "full_page_writes": "on",
+    "max_connections": "40",
+    "max_wal_size": "1GB",
+    "random_page_cost": "4",
+    "shared_buffers": "128MB",
+    "synchronous_commit": "on",
+    "wal_level": "replica",
+    "wal_sync_method": "fdatasync",
+    "work_mem": "4MB"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "postgres",
+  "server_version": "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "run_id": 9,
+  "repetition": 1,
+  "workload": "order",
+  "seed": 115216,
+  "concurrency": 1,
+  "isolation": "read committed",
+  "warmup_seconds": 10,
+  "warmup_counts": {
+    "durable_order_transaction": {
+      "started": 6813,
+      "successful_in_window": 6812,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 10,
+  "actual_measurement_window_seconds": 10,
+  "shutdown_wait_ms": 0.537588,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T07:05:54.906585201Z",
+  "stopped_at_utc": "2026-12-15T07:06:04.906585201Z",
+  "status": "completed",
+  "classes": {
+    "durable_order_transaction": {
+      "counts": {
+        "started": 6450,
+        "successful_in_window": 6449,
+        "late_success": 1,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 6449
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 1.426553,
+        "p95_ms": 2.097855,
+        "p99_ms": 4.08964,
+        "min_ms": 1.009321,
+        "max_ms": 12.300862
+      },
+      "successful_ops_per_sec": 644.9
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 6450,
+      "successful_in_window": 6449,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 6449
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 1.426553,
+      "p95_ms": 2.097855,
+      "p99_ms": 4.08964,
+      "min_ms": 1.009321,
+      "max_ms": 12.300862
+    },
+    "successful_ops_per_sec": 644.9
+  },
+  "write_integrity": {
+    "expected_committed_orders": 6450,
+    "observed_orders": 6450,
+    "observed_items": 19350,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/smoke-03/raw/postgres_order_c1_r1_run9_events.csv.gz"
+}

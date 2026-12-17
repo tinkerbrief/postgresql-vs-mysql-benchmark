@@ -1,0 +1,15 @@
+{
+  "generator": "art015-fixed-formula-v1",
+  "seed": 15015,
+  "source": "harness/main.go",
+  "customers": 10000,
+  "products": 10000,
+  "orders": 200000,
+  "order_items": 600000,
+  "items_per_order": 3,
+  "inventory_quantity_each": 1000000000,
+  "id_policy": "Explicit integer IDs; no sequences or auto increment",
+  "time_policy": "UTC epoch seconds",
+  "money_policy": "Integer cents",
+  "distribution": "Each customer has 20 orders; deterministic modular product and quantity formulas. Seeded order timestamps span 200000 seconds. Workload keys use a per-worker deterministic pseudorandom stream."
+}

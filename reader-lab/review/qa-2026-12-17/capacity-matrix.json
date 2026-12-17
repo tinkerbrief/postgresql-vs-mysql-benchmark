@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "matrix": {
+    "expected_cells": 2,
+    "observed_summary_files": 2,
+    "repetitions": 1,
+    "engines": [
+      "postgres",
+      "mysql"
+    ],
+    "workloads": [
+      "point"
+    ],
+    "concurrency": [
+      32
+    ]
+  },
+  "engine_versions": {
+    "postgres": [
+      "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+    ],
+    "mysql": [
+      "9.7.4"
+    ]
+  },
+  "completed_cells": [
+    {
+      "file": "mysql_point_c32_r1_run102_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 102
+    },
+    {
+      "file": "postgres_point_c32_r1_run101_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 101
+    }
+  ],
+  "cells_with_errors": [],
+  "problems": [],
+  "note": "A passing structural matrix report does not remove or excuse counted operation errors; classify them separately."
+}

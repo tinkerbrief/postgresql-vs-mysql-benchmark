@@ -1,0 +1,3 @@
+2026/12/15 07:02:06.893494 warmup start engine=mysql workload=point concurrency=1 duration=10s
+2026/12/15 07:02:18.329098 measurement start engine=mysql workload=point concurrency=1 duration=10s
+2026/12/15 07:02:29.837631 measurement end engine=mysql workload=point status=completed success=36756 errors=0 throughput=3675.60 ops/s

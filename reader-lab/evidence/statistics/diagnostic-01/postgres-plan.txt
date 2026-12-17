@@ -1,0 +1,34 @@
+## indexed_product_point_read
+Index Scan using products_pkey on products  (cost=0.29..8.30 rows=1 width=28) (actual time=0.069..0.070 rows=1.00 loops=1)
+  Index Cond: (id = 5000)
+  Index Searches: 1
+  Buffers: shared hit=4 read=2
+Planning:
+  Buffers: shared hit=83 read=3
+Planning Time: 0.560 ms
+Execution Time: 0.103 ms
+## customer_order_join_aggregation
+Aggregate  (cost=320.93..320.94 rows=1 width=40) (actual time=1.151..1.152 rows=1.00 loops=1)
+  Buffers: shared hit=44 read=65
+  ->  Sort  (cost=320.48..320.63 rows=60 width=16) (actual time=1.122..1.127 rows=60.00 loops=1)
+        Sort Key: o.id
+        Sort Method: quicksort  Memory: 26kB
+        Buffers: shared hit=44 read=65
+        ->  Nested Loop  (cost=5.15..318.70 rows=60 width=16) (actual time=0.269..1.076 rows=60.00 loops=1)
+              Buffers: shared hit=41 read=65
+              ->  Bitmap Heap Scan on orders o  (cost=4.72..78.55 rows=20 width=8) (actual time=0.221..0.373 rows=20.00 loops=1)
+                    Recheck Cond: ((customer_id = 42) AND (created_at_epoch >= 1700000000) AND (created_at_epoch < 1731536000) AND (id <= 200000))
+                    Heap Blocks: exact=20
+                    Buffers: shared hit=6 read=20
+                    ->  Bitmap Index Scan on idx_orders_customer_created  (cost=0.00..4.72 rows=20 width=0) (actual time=0.078..0.078 rows=20.00 loops=1)
+                          Index Cond: ((customer_id = 42) AND (created_at_epoch >= 1700000000) AND (created_at_epoch < 1731536000) AND (id <= 200000))
+                          Index Searches: 1
+                          Buffers: shared hit=3 read=3
+              ->  Index Scan using order_items_pkey on order_items oi  (cost=0.42..11.98 rows=3 width=16) (actual time=0.033..0.033 rows=3.00 loops=20)
+                    Index Cond: (order_id = o.id)
+                    Index Searches: 20
+                    Buffers: shared hit=35 read=45
+Planning:
+  Buffers: shared hit=145 read=23
+Planning Time: 1.078 ms
+Execution Time: 1.291 ms

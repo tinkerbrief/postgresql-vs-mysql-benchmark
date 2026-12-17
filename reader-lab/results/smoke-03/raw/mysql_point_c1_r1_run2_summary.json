@@ -1,0 +1,80 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "mysql",
+  "server_version": "9.7.4",
+  "run_id": 2,
+  "repetition": 1,
+  "workload": "point",
+  "seed": 115016,
+  "concurrency": 1,
+  "isolation": "READ-COMMITTED",
+  "warmup_seconds": 10,
+  "warmup_counts": {
+    "point_read": {
+      "started": 37288,
+      "successful_in_window": 37287,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 10,
+  "actual_measurement_window_seconds": 10,
+  "shutdown_wait_ms": 0.172683,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T07:02:18.329095353Z",
+  "stopped_at_utc": "2026-12-15T07:02:28.329095353Z",
+  "status": "completed",
+  "classes": {
+    "point_read": {
+      "counts": {
+        "started": 36757,
+        "successful_in_window": 36756,
+        "late_success": 1,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 36756
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 0.251707,
+        "p95_ms": 0.357483,
+        "p99_ms": 0.550629,
+        "min_ms": 0.181108,
+        "max_ms": 6.887218
+      },
+      "successful_ops_per_sec": 3675.6
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 36757,
+      "successful_in_window": 36756,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 36756
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 0.251707,
+      "p95_ms": 0.357483,
+      "p99_ms": 0.550629,
+      "min_ms": 0.181108,
+      "max_ms": 6.887218
+    },
+    "successful_ops_per_sec": 3675.6
+  },
+  "write_integrity": {
+    "expected_committed_orders": 0,
+    "observed_orders": 0,
+    "observed_items": 0,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/smoke-03/raw/mysql_point_c1_r1_run2_events.csv.gz"
+}

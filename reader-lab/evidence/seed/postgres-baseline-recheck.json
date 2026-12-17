@@ -1,0 +1,41 @@
+{
+  "database": "art015_lab",
+  "dataset": {
+    "customers": 10000,
+    "generator_version": "art015-fixed-formula-v1",
+    "inventory_quantity_each": 1000000000,
+    "order_items": 600000,
+    "orders": 200000,
+    "products": 10000,
+    "seed": 15015
+  },
+  "engine": "postgres",
+  "tables": {
+    "customers": {
+      "name": "customers",
+      "count": 10000,
+      "sha256": "c07553435798142236850aa4426f08ab1bdd1a2176c5479cef402eedec4781fd"
+    },
+    "inventory": {
+      "name": "inventory",
+      "count": 10000,
+      "sha256": "b9c04102e0b08e8aa8a42e856959807fa7835ca66b119ce45604ffc82d830a06"
+    },
+    "order_items": {
+      "name": "order_items",
+      "count": 600000,
+      "sha256": "35f89490ab8e65bdc6171ef308d1d4f11009c221fb42030e084ed27fd5b1d13d"
+    },
+    "orders": {
+      "name": "orders",
+      "count": 200000,
+      "sha256": "753b0c3658d3dbfd72416ff365530eec73fb2ec2fcb90046d0a9209815483014"
+    },
+    "products": {
+      "name": "products",
+      "count": 10000,
+      "sha256": "2bd135806253f50fad783aec536257def96b25414654bd339e4896ceb5b56a8c"
+    }
+  },
+  "verified_at_utc": "2026-12-15T05:59:36.255788238Z"
+}

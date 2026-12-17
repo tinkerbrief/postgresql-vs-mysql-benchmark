@@ -1,0 +1,900 @@
+{
+  "passed": true,
+  "matrix": {
+    "expected_cells": 72,
+    "observed_summary_files": 72,
+    "repetitions": 3,
+    "engines": [
+      "postgres",
+      "mysql"
+    ],
+    "workloads": [
+      "join",
+      "mixed",
+      "order",
+      "point"
+    ],
+    "concurrency": [
+      1,
+      8,
+      32
+    ]
+  },
+  "engine_versions": {
+    "postgres": [
+      "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+    ],
+    "mysql": [
+      "9.7.4"
+    ]
+  },
+  "completed_cells": [
+    {
+      "file": "mysql_join_c1_r1_run7_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 7
+    },
+    {
+      "file": "mysql_join_c1_r2_run31_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 31
+    },
+    {
+      "file": "mysql_join_c1_r3_run55_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 55
+    },
+    {
+      "file": "mysql_join_c32_r1_run11_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "join",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 11
+    },
+    {
+      "file": "mysql_join_c32_r2_run35_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "join",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 35
+    },
+    {
+      "file": "mysql_join_c32_r3_run59_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "join",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 59
+    },
+    {
+      "file": "mysql_join_c8_r1_run10_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 10
+    },
+    {
+      "file": "mysql_join_c8_r2_run34_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 34
+    },
+    {
+      "file": "mysql_join_c8_r3_run58_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 58
+    },
+    {
+      "file": "mysql_mixed_c1_r1_run19_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 19
+    },
+    {
+      "file": "mysql_mixed_c1_r2_run43_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 43
+    },
+    {
+      "file": "mysql_mixed_c1_r3_run67_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 67
+    },
+    {
+      "file": "mysql_mixed_c32_r1_run23_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "mixed",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 23
+    },
+    {
+      "file": "mysql_mixed_c32_r2_run47_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "mixed",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 47
+    },
+    {
+      "file": "mysql_mixed_c32_r3_run71_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "mixed",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 71
+    },
+    {
+      "file": "mysql_mixed_c8_r1_run22_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 22
+    },
+    {
+      "file": "mysql_mixed_c8_r2_run46_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 46
+    },
+    {
+      "file": "mysql_mixed_c8_r3_run70_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 70
+    },
+    {
+      "file": "mysql_order_c1_r1_run14_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 14
+    },
+    {
+      "file": "mysql_order_c1_r2_run38_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 38
+    },
+    {
+      "file": "mysql_order_c1_r3_run62_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 62
+    },
+    {
+      "file": "mysql_order_c32_r1_run18_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "order",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 18
+    },
+    {
+      "file": "mysql_order_c32_r2_run42_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "order",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 42
+    },
+    {
+      "file": "mysql_order_c32_r3_run66_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "order",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 66
+    },
+    {
+      "file": "mysql_order_c8_r1_run15_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 15
+    },
+    {
+      "file": "mysql_order_c8_r2_run39_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 39
+    },
+    {
+      "file": "mysql_order_c8_r3_run63_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 63
+    },
+    {
+      "file": "mysql_point_c1_r1_run2_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 2
+    },
+    {
+      "file": "mysql_point_c1_r2_run26_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 26
+    },
+    {
+      "file": "mysql_point_c1_r3_run50_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 50
+    },
+    {
+      "file": "mysql_point_c32_r1_run6_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 6
+    },
+    {
+      "file": "mysql_point_c32_r2_run30_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 30
+    },
+    {
+      "file": "mysql_point_c32_r3_run54_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 54
+    },
+    {
+      "file": "mysql_point_c8_r1_run3_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 3
+    },
+    {
+      "file": "mysql_point_c8_r2_run27_summary.json",
+      "key": [
+        2,
+        "mysql",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 27
+    },
+    {
+      "file": "mysql_point_c8_r3_run51_summary.json",
+      "key": [
+        3,
+        "mysql",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 51
+    },
+    {
+      "file": "postgres_join_c1_r1_run8_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 8
+    },
+    {
+      "file": "postgres_join_c1_r2_run32_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 32
+    },
+    {
+      "file": "postgres_join_c1_r3_run56_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 56
+    },
+    {
+      "file": "postgres_join_c32_r1_run12_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "join",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 12
+    },
+    {
+      "file": "postgres_join_c32_r2_run36_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "join",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 36
+    },
+    {
+      "file": "postgres_join_c32_r3_run60_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "join",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 60
+    },
+    {
+      "file": "postgres_join_c8_r1_run9_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 9
+    },
+    {
+      "file": "postgres_join_c8_r2_run33_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 33
+    },
+    {
+      "file": "postgres_join_c8_r3_run57_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 57
+    },
+    {
+      "file": "postgres_mixed_c1_r1_run20_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 20
+    },
+    {
+      "file": "postgres_mixed_c1_r2_run44_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 44
+    },
+    {
+      "file": "postgres_mixed_c1_r3_run68_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 68
+    },
+    {
+      "file": "postgres_mixed_c32_r1_run24_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "mixed",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 24
+    },
+    {
+      "file": "postgres_mixed_c32_r2_run48_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "mixed",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 48
+    },
+    {
+      "file": "postgres_mixed_c32_r3_run72_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "mixed",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 72
+    },
+    {
+      "file": "postgres_mixed_c8_r1_run21_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 21
+    },
+    {
+      "file": "postgres_mixed_c8_r2_run45_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 45
+    },
+    {
+      "file": "postgres_mixed_c8_r3_run69_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 69
+    },
+    {
+      "file": "postgres_order_c1_r1_run13_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 13
+    },
+    {
+      "file": "postgres_order_c1_r2_run37_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 37
+    },
+    {
+      "file": "postgres_order_c1_r3_run61_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 61
+    },
+    {
+      "file": "postgres_order_c32_r1_run17_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "order",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 17
+    },
+    {
+      "file": "postgres_order_c32_r2_run41_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "order",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 41
+    },
+    {
+      "file": "postgres_order_c32_r3_run65_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "order",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 65
+    },
+    {
+      "file": "postgres_order_c8_r1_run16_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 16
+    },
+    {
+      "file": "postgres_order_c8_r2_run40_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 40
+    },
+    {
+      "file": "postgres_order_c8_r3_run64_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 64
+    },
+    {
+      "file": "postgres_point_c1_r1_run1_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 1
+    },
+    {
+      "file": "postgres_point_c1_r2_run25_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 25
+    },
+    {
+      "file": "postgres_point_c1_r3_run49_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 49
+    },
+    {
+      "file": "postgres_point_c32_r1_run5_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 5
+    },
+    {
+      "file": "postgres_point_c32_r2_run29_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 29
+    },
+    {
+      "file": "postgres_point_c32_r3_run53_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "point",
+        32
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 53
+    },
+    {
+      "file": "postgres_point_c8_r1_run4_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 4
+    },
+    {
+      "file": "postgres_point_c8_r2_run28_summary.json",
+      "key": [
+        2,
+        "postgres",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 28
+    },
+    {
+      "file": "postgres_point_c8_r3_run52_summary.json",
+      "key": [
+        3,
+        "postgres",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 52
+    }
+  ],
+  "cells_with_errors": [],
+  "problems": [],
+  "note": "A passing structural matrix report does not remove or excuse counted operation errors; classify them separately."
+}

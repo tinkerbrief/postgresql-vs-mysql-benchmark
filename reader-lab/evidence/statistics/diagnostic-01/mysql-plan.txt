@@ -1,0 +1,10 @@
+## indexed_product_point_read
+-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=112e-6..181e-6 rows=1 loops=1)
+
+## customer_order_join_aggregation
+-> Aggregate: sum(oi.line_total_cents), count(distinct o.id)  (cost=34.5 rows=1) (actual time=1.71..1.71 rows=1 loops=1)
+    -> Nested loop inner join  (cost=27.6 rows=29.9) (actual time=0.15..1.64 rows=60 loops=1)
+        -> Filter: ((o.customer_id = 42) and (o.id <= 200000) and (o.created_at_epoch >= 1700000000) and (o.created_at_epoch < 1731536000))  (cost=4.95 rows=10) (actual time=0.0397..0.0601 rows=20 loops=1)
+            -> Covering index range scan on o using idx_orders_customer_created over (customer_id = 42 AND 1700000000 <= created_at_epoch < 1731536000)  (cost=4.95 rows=20) (actual time=0.0244..0.0322 rows=20 loops=1)
+        -> Index lookup on oi using PRIMARY (order_id = o.id)  (cost=2 rows=2.99) (actual time=0.0774..0.0783 rows=3 loops=20)
+

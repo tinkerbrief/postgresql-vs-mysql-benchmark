@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "summaries": 2,
+  "recomputed_class_rows": 2,
+  "failures": [],
+  "runs": [
+    {
+      "file": "results/capacity-02/raw/mysql_point_c32_r1_run102_summary.json",
+      "raw_event_count": 251226,
+      "events_sha256": "d2e662617904a61e3a294d3dd6afc440174052ff7eccf901342d0864dad03ab2",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/capacity-02/raw/postgres_point_c32_r1_run101_summary.json",
+      "raw_event_count": 689973,
+      "events_sha256": "6f226776d93f95936542303ada92bd88eb367750fc47b32ea249c92b2894b216",
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "csv": "results/capacity-02/recomputed.csv"
+}

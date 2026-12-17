@@ -1,0 +1,9 @@
+2026/12/15 08:17:30.074668 warmup start engine=postgres workload=mixed concurrency=1 duration=20s
+2026/12/15 08:17:40.075294 measurement progress engine=postgres workload=mixed elapsed=10s
+2026/12/15 08:17:51.542518 measurement start engine=postgres workload=mixed concurrency=1 duration=1m0s
+2026/12/15 08:18:01.542626 measurement progress engine=postgres workload=mixed elapsed=10s
+2026/12/15 08:18:11.542639 measurement progress engine=postgres workload=mixed elapsed=20s
+2026/12/15 08:18:21.542662 measurement progress engine=postgres workload=mixed elapsed=30s
+2026/12/15 08:18:31.542666 measurement progress engine=postgres workload=mixed elapsed=40s
+2026/12/15 08:18:41.542572 measurement progress engine=postgres workload=mixed elapsed=50s
+2026/12/15 08:18:53.209704 measurement end engine=postgres workload=mixed status=completed success=115226 errors=0 throughput=1920.43 ops/s

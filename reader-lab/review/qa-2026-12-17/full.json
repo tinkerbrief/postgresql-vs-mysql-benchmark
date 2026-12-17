@@ -1,0 +1,513 @@
+{
+  "passed": true,
+  "summaries": 72,
+  "recomputed_class_rows": 90,
+  "failures": [],
+  "runs": [
+    {
+      "file": "results/full/raw/mysql_join_c1_r1_run7_summary.json",
+      "raw_event_count": 107827,
+      "events_sha256": "c378a272a290da5305dbacbf22491829893cc7552d8fd3aa540ab54a8c2f5516",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c1_r2_run31_summary.json",
+      "raw_event_count": 109245,
+      "events_sha256": "9451d040dfa8bdbd6298aa6a2afc23e2c5e8a808a1e168187a150007796f0ca8",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c1_r3_run55_summary.json",
+      "raw_event_count": 105939,
+      "events_sha256": "7c708015cb75f441f73388259577189e3bd8268be975ef33df723ba094cd0f8d",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c32_r1_run11_summary.json",
+      "raw_event_count": 353623,
+      "events_sha256": "07786635027cef8692a9a56260c9ea2b397048ecc8f54bfc196231aa644e87c8",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c32_r2_run35_summary.json",
+      "raw_event_count": 347985,
+      "events_sha256": "2f8c44dfadc6498a31f37a2ddc58b122f95c53c84a5e15638c97f54a71e0f481",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c32_r3_run59_summary.json",
+      "raw_event_count": 346363,
+      "events_sha256": "3195ac7d818a82bcef228da666548b212afc60884d599c6f20d70e1313700883",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c8_r1_run10_summary.json",
+      "raw_event_count": 357810,
+      "events_sha256": "82c0921b5b51c47e84cb2520b4ebe632e8019e79e122dd54aa1250e217f38800",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c8_r2_run34_summary.json",
+      "raw_event_count": 360529,
+      "events_sha256": "fbeada22e3f37a1a1364e129db5fb9ae49da41cf4339c14d615bf9b7fa4fc43e",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_join_c8_r3_run58_summary.json",
+      "raw_event_count": 356613,
+      "events_sha256": "04fe906673726c18e6335298753c19c5b7509a51f3eccadbf85b54deface8eff",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c1_r1_run19_summary.json",
+      "raw_event_count": 42147,
+      "events_sha256": "e8ed5febf65ca02ffbbdd2e8b281f491130e9d88cd151b4709d7310304a0bdf2",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c1_r2_run43_summary.json",
+      "raw_event_count": 42671,
+      "events_sha256": "2db7ae55d634dd4f02bba49cac209a7dd9d18d82d03360a22086d5ba4735552f",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c1_r3_run67_summary.json",
+      "raw_event_count": 42292,
+      "events_sha256": "cf3e7d60a2f2277947deb4a895d1a2cd33e9be9cee6048379723fb33fbcd3c28",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c32_r1_run23_summary.json",
+      "raw_event_count": 184339,
+      "events_sha256": "b6d0957bc513b2bcb57f9c557bd2c11b690f747f4becd661318156c456362bc5",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c32_r2_run47_summary.json",
+      "raw_event_count": 186495,
+      "events_sha256": "ba0cb91c912ed51313882ea20815b404421c75d8dd5ccfa2e52113cea3d361cd",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c32_r3_run71_summary.json",
+      "raw_event_count": 180918,
+      "events_sha256": "a061e3fea69d1e2c442025e6e18ebc8187cf708f796258d4509c18043e091de1",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c8_r1_run22_summary.json",
+      "raw_event_count": 160568,
+      "events_sha256": "553ac9b41572af1904a8461cca6a8be7d5d1646f78499173c538eaf86897d452",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c8_r2_run46_summary.json",
+      "raw_event_count": 162788,
+      "events_sha256": "12f91570556b2e3ba0e3bedda98cbc1b59854e5b20c7b76c617ae79f445ade09",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_mixed_c8_r3_run70_summary.json",
+      "raw_event_count": 160909,
+      "events_sha256": "e35a4c700919e3df31526da53b6c80d84bdb08ac1ca913b0be1523287c382e8c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c1_r1_run14_summary.json",
+      "raw_event_count": 15298,
+      "events_sha256": "e12731aee6fbaee7aeb80d608fd47ac547e15d6ba2c077ded59a6b0b342e95d9",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c1_r2_run38_summary.json",
+      "raw_event_count": 14863,
+      "events_sha256": "6205260191d0df496d7faa1a2f483aa6e2925e14079ab92126565e86fa3ac559",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c1_r3_run62_summary.json",
+      "raw_event_count": 14793,
+      "events_sha256": "4d9937e1724d6d99b0a428e848ae60f805521911d17fc3cb7801d131d94f9e8d",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c32_r1_run18_summary.json",
+      "raw_event_count": 71566,
+      "events_sha256": "2fafc494273a1903ac22aeb75c6ba351e7a158d95f3280b0fed3d781689f1e6d",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c32_r2_run42_summary.json",
+      "raw_event_count": 71425,
+      "events_sha256": "d8f97435272f6265f629489c3c9a6f192e03d718423ed1eb25d3f6a6083b1243",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c32_r3_run66_summary.json",
+      "raw_event_count": 70201,
+      "events_sha256": "a40c2012aa06e9e491afda5e657820861032cb97ecb9a8397bee320a9ad26124",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c8_r1_run15_summary.json",
+      "raw_event_count": 58864,
+      "events_sha256": "4cb1d05d2103b5c728f4a6f04724edfcf8901333f4659853a18409a939a75453",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c8_r2_run39_summary.json",
+      "raw_event_count": 57295,
+      "events_sha256": "6bc78d3dc291b7c2d34ac390cd1f358bf4e81fc4912522be103b65e270071ecd",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_order_c8_r3_run63_summary.json",
+      "raw_event_count": 57179,
+      "events_sha256": "89313e398a5190dbb8170bafb9e48ee343dd33ca97c531090e3dfc148e22efb5",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c1_r1_run2_summary.json",
+      "raw_event_count": 228935,
+      "events_sha256": "3813ad3d1cbe370778b745e5bdec6c148f22d337b957299495d91b1eeb08032c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c1_r2_run26_summary.json",
+      "raw_event_count": 225949,
+      "events_sha256": "82788f9bb4dfa5ab4b95b8f6ca75550e8072e825ebb2a85a502c9324fbb648a4",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c1_r3_run50_summary.json",
+      "raw_event_count": 219222,
+      "events_sha256": "6b316865ce5f53dd26cbce0e05377eb7a6503869a60ffe78eb5dd893804880f1",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c32_r1_run6_summary.json",
+      "raw_event_count": 835190,
+      "events_sha256": "acbb80034a38e5494543441c66a9bfb1dfffb65a38dfbd80477013cc0b392ca0",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c32_r2_run30_summary.json",
+      "raw_event_count": 826557,
+      "events_sha256": "67834979b980edbb97b30d1e11036bdbe2c1771a6131dd766a28266ab572b431",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c32_r3_run54_summary.json",
+      "raw_event_count": 864995,
+      "events_sha256": "a22ab435d8563285d186c8f169f6003e353d0dd45254a0817d5818284dd18680",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c8_r1_run3_summary.json",
+      "raw_event_count": 704596,
+      "events_sha256": "ce9d8498d08f42cda9d0620773d5e01950577908acffc57ec7c940ae9ae79834",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c8_r2_run27_summary.json",
+      "raw_event_count": 713733,
+      "events_sha256": "87346930265730e789c2371606705a11b015e871de1f8bf8d8017b5baae8c8e2",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/mysql_point_c8_r3_run51_summary.json",
+      "raw_event_count": 711153,
+      "events_sha256": "f9939f1ddc1658affc825db7fdfb0efdbfa50e82fff19bef1b5be64b37e9007b",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c1_r1_run8_summary.json",
+      "raw_event_count": 280480,
+      "events_sha256": "c38d8d78e08d2677e56965bb3b57d2895aaf6b1edba37be5ff3906c40cbfe930",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c1_r2_run32_summary.json",
+      "raw_event_count": 267465,
+      "events_sha256": "c4e0f400cdf7852d1cea90962f0cda191b83499be7e2145c55a33f6972fd7357",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c1_r3_run56_summary.json",
+      "raw_event_count": 279456,
+      "events_sha256": "1f8bc900b848dde19f91458d6aa3d9391d0e4dcab123e711a2ce53eb6184adb1",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c32_r1_run12_summary.json",
+      "raw_event_count": 851208,
+      "events_sha256": "080b986effb3b9754315d50c00afa029f2eee4cc76b99ad30ac5b5cafd0f2a70",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c32_r2_run36_summary.json",
+      "raw_event_count": 846021,
+      "events_sha256": "c45b96c5d8fa1d9ddc8216f604e6d883838491c0d4e201438299eb2a789fa72a",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c32_r3_run60_summary.json",
+      "raw_event_count": 845233,
+      "events_sha256": "2c2d9cf48c5a7e41f5224742232a4d52d3c0aebd26e6de2ca050f389bd61ad3a",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c8_r1_run9_summary.json",
+      "raw_event_count": 894377,
+      "events_sha256": "3121fab24a8ff5c301d92ed62da322d51d2a4ae3784851a5494e8d99d578177f",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c8_r2_run33_summary.json",
+      "raw_event_count": 859965,
+      "events_sha256": "43b2412b4774bc3520a235294d4c7ea55559c731cec90d60d57544b704e4369e",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_join_c8_r3_run57_summary.json",
+      "raw_event_count": 885941,
+      "events_sha256": "b5c282dda94c9ca8b9054a2d9748f4e5645d3cecd340b75a488e00e5ad4e8a16",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c1_r1_run20_summary.json",
+      "raw_event_count": 116109,
+      "events_sha256": "a8e4b3f3579a67351a68793caa19400910fe2434dc39d553db4c734620f9718d",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c1_r2_run44_summary.json",
+      "raw_event_count": 115227,
+      "events_sha256": "ce66aef576cf17d99a53cc46f5173b2aeb2e766d5cd1d09fcf4a6e25e5170e7c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c1_r3_run68_summary.json",
+      "raw_event_count": 112014,
+      "events_sha256": "d542d1e66fea910de05122c3341dc0ef47201e5bed96cc7c3f53a4196aa44659",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c32_r1_run24_summary.json",
+      "raw_event_count": 503314,
+      "events_sha256": "28d904c734485248e777dbff0cc657dca75a1d36080be34b549e698f8cc50b0b",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c32_r2_run48_summary.json",
+      "raw_event_count": 522187,
+      "events_sha256": "ea477cd5d1a8bc83b8c8cdb962f16a6a18c6aae24fa1683b10c287fed3505de6",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c32_r3_run72_summary.json",
+      "raw_event_count": 516303,
+      "events_sha256": "8358c8d0c38f93afc0659c5d1ad1d86f536f98d0c786649d065a92eba07ef11c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c8_r1_run21_summary.json",
+      "raw_event_count": 451803,
+      "events_sha256": "18c5691a09fcad40ae11504f4962b8f9f477a9fdb7f0aaa56ca1d0735f962875",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c8_r2_run45_summary.json",
+      "raw_event_count": 444875,
+      "events_sha256": "7e285c86412c4a71242d078734943172a6f5108835626f30f9126aaef323c26e",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_mixed_c8_r3_run69_summary.json",
+      "raw_event_count": 451039,
+      "events_sha256": "3c11158760baa3802b5e9718d811b296127602848c8ce6d7b46a5b61115abc26",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c1_r1_run13_summary.json",
+      "raw_event_count": 41917,
+      "events_sha256": "04b728118e3bf74fde94025b5e76234af2fd78ea22bb70aaa57e342fe8113eea",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c1_r2_run37_summary.json",
+      "raw_event_count": 42204,
+      "events_sha256": "b70dcc563d44434adabc3ff85d6044ea4105f6a53fc9db895c9062f2a8e4f00a",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c1_r3_run61_summary.json",
+      "raw_event_count": 41895,
+      "events_sha256": "6d7a3e2519891233dea71f71443d71d8a5df8f5943492b0673535e63bf74617c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c32_r1_run17_summary.json",
+      "raw_event_count": 192456,
+      "events_sha256": "9268b2b9303651123357c14f12d0af14e3fd1815e2f30cfa4bd7cfc8efdc38db",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c32_r2_run41_summary.json",
+      "raw_event_count": 193881,
+      "events_sha256": "3ed634269d1e8bdb8e4314b78680666139ca9f492584180813af7d318ff5492c",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c32_r3_run65_summary.json",
+      "raw_event_count": 191742,
+      "events_sha256": "0b402fed38e4d163b10ed4048f39200c68fc2661abfd676465878ae398d43202",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c8_r1_run16_summary.json",
+      "raw_event_count": 167788,
+      "events_sha256": "57c87ff8fdb717aeb1bd019741a239c38ea64b3b3917b898aca3f1aea2082a71",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c8_r2_run40_summary.json",
+      "raw_event_count": 162208,
+      "events_sha256": "d23884c8e6e6e25417958d19ff0142b891dd66c8d6e65d8e39982e790a4869f7",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_order_c8_r3_run64_summary.json",
+      "raw_event_count": 167489,
+      "events_sha256": "bad187f84267f948734740c8fd4772f87397c72806140840919db851e504fe14",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c1_r1_run1_summary.json",
+      "raw_event_count": 554931,
+      "events_sha256": "d27cfe767f79854e9fcfe7c76f9426955b9824a5b51397babbf64265126a06d1",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c1_r2_run25_summary.json",
+      "raw_event_count": 538772,
+      "events_sha256": "efbcc748fe5c9ce9058b7aa3c58f993d15fbacf3f0a785f3d19708527fde2dcb",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c1_r3_run49_summary.json",
+      "raw_event_count": 552514,
+      "events_sha256": "36672218ebbcd0022da72f8c8a414661fdb67b0b20c404cb1d6af1f45f042215",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c32_r1_run5_summary.json",
+      "raw_event_count": 2146441,
+      "events_sha256": "71713cb07c673f8d02700dd7fc17381ff7a4683873d7f892ece3f685deb3b696",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c32_r2_run29_summary.json",
+      "raw_event_count": 2122245,
+      "events_sha256": "c0f50557e41a67835fcb3ba0be3e1709027a18affb46eafc3477b46ecdb59b93",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c32_r3_run53_summary.json",
+      "raw_event_count": 2132378,
+      "events_sha256": "c6aa5e9a1961bffc2acd2a5488cd40f1b3ecd77671fc3bfbf2597d8c30a1fef1",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c8_r1_run4_summary.json",
+      "raw_event_count": 1990062,
+      "events_sha256": "aea37485bec694f47c4209bc5fb6bff3eb6878f56c28a22b9403972ca26635a9",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c8_r2_run28_summary.json",
+      "raw_event_count": 1970819,
+      "events_sha256": "dd3af8f5a5c961086386f72396a7a4062164d6c69b0734fc9bb5b609b7817917",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "file": "results/full/raw/postgres_point_c8_r3_run52_summary.json",
+      "raw_event_count": 1982603,
+      "events_sha256": "7d55260415d39f919597745b5e884116f5046134f177e4c27c96e9860eefe820",
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "csv": "../raw-art015/qa/full.csv"
+}

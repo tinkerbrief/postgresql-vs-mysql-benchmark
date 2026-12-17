@@ -1,0 +1,749 @@
+{
+  "article_id": "ART-015",
+  "versions": {
+    "harness": "0.1.0",
+    "go_build_toolchain": "go1.27.1",
+    "postgres_tag_requested": "postgres:19.0",
+    "postgres_actual_version": "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "mysql_tag_requested": "art015/mysql:9.7.4.1-debian13-r2",
+    "mysql_actual_version": "9.7.4 (Oracle MySQL Community Server package 9.7.4.1-1debian13)",
+    "mysql_driver": "github.com/go-sql-driver/mysql v1.10.2",
+    "postgres_driver": "github.com/jackc/pgx/v5 v5.13.0",
+    "mysql_original_oci_tag": "mysql:9.7.4.1",
+    "mysql_package_version": "9.7.4.1-1debian13",
+    "mysql_compatibility_probe_sql_version": "9.7.4"
+  },
+  "dataset": {
+    "definition": {
+      "customers": 10000,
+      "generator_version": "art015-fixed-formula-v1",
+      "inventory_quantity_each": 1000000000,
+      "order_items": 600000,
+      "orders": 200000,
+      "products": 10000,
+      "seed": 15015
+    },
+    "postgres_baseline_tables": {
+      "customers": {
+        "name": "customers",
+        "count": 10000,
+        "sha256": "c07553435798142236850aa4426f08ab1bdd1a2176c5479cef402eedec4781fd"
+      },
+      "inventory": {
+        "name": "inventory",
+        "count": 10000,
+        "sha256": "b9c04102e0b08e8aa8a42e856959807fa7835ca66b119ce45604ffc82d830a06"
+      },
+      "order_items": {
+        "name": "order_items",
+        "count": 600000,
+        "sha256": "35f89490ab8e65bdc6171ef308d1d4f11009c221fb42030e084ed27fd5b1d13d"
+      },
+      "orders": {
+        "name": "orders",
+        "count": 200000,
+        "sha256": "753b0c3658d3dbfd72416ff365530eec73fb2ec2fcb90046d0a9209815483014"
+      },
+      "products": {
+        "name": "products",
+        "count": 10000,
+        "sha256": "2bd135806253f50fad783aec536257def96b25414654bd339e4896ceb5b56a8c"
+      }
+    },
+    "mysql_baseline_tables": {
+      "customers": {
+        "name": "customers",
+        "count": 10000,
+        "sha256": "c07553435798142236850aa4426f08ab1bdd1a2176c5479cef402eedec4781fd"
+      },
+      "inventory": {
+        "name": "inventory",
+        "count": 10000,
+        "sha256": "b9c04102e0b08e8aa8a42e856959807fa7835ca66b119ce45604ffc82d830a06"
+      },
+      "order_items": {
+        "name": "order_items",
+        "count": 600000,
+        "sha256": "35f89490ab8e65bdc6171ef308d1d4f11009c221fb42030e084ed27fd5b1d13d"
+      },
+      "orders": {
+        "name": "orders",
+        "count": 200000,
+        "sha256": "753b0c3658d3dbfd72416ff365530eec73fb2ec2fcb90046d0a9209815483014"
+      },
+      "products": {
+        "name": "products",
+        "count": 10000,
+        "sha256": "2bd135806253f50fad783aec536257def96b25414654bd339e4896ceb5b56a8c"
+      }
+    },
+    "cross_engine_parity": "passed: five table counts and SHA-256 fingerprints matched"
+  },
+  "matrix": {
+    "frozen": true,
+    "smoke": {
+      "planned_cells": 16,
+      "repetitions": 1,
+      "concurrency": [
+        1,
+        8
+      ],
+      "workloads": [
+        "point",
+        "join",
+        "order",
+        "mixed"
+      ],
+      "warmup_seconds": 10,
+      "measurement_seconds": 10
+    },
+    "full": {
+      "cells": 72,
+      "repetitions": 3,
+      "concurrency": [
+        1,
+        8,
+        32
+      ],
+      "workloads": [
+        "point",
+        "join",
+        "order",
+        "mixed"
+      ],
+      "warmup_seconds": 20,
+      "measurement_seconds": 60,
+      "plan": [
+        {
+          "run_id": 1,
+          "repetition": 1,
+          "workload": "point",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 115016
+        },
+        {
+          "run_id": 2,
+          "repetition": 1,
+          "workload": "point",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 115016
+        },
+        {
+          "run_id": 3,
+          "repetition": 1,
+          "workload": "point",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 115023
+        },
+        {
+          "run_id": 4,
+          "repetition": 1,
+          "workload": "point",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 115023
+        },
+        {
+          "run_id": 5,
+          "repetition": 1,
+          "workload": "point",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 115047
+        },
+        {
+          "run_id": 6,
+          "repetition": 1,
+          "workload": "point",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 115047
+        },
+        {
+          "run_id": 7,
+          "repetition": 1,
+          "workload": "join",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 115116
+        },
+        {
+          "run_id": 8,
+          "repetition": 1,
+          "workload": "join",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 115116
+        },
+        {
+          "run_id": 9,
+          "repetition": 1,
+          "workload": "join",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 115123
+        },
+        {
+          "run_id": 10,
+          "repetition": 1,
+          "workload": "join",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 115123
+        },
+        {
+          "run_id": 11,
+          "repetition": 1,
+          "workload": "join",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 115147
+        },
+        {
+          "run_id": 12,
+          "repetition": 1,
+          "workload": "join",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 115147
+        },
+        {
+          "run_id": 13,
+          "repetition": 1,
+          "workload": "order",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 115216
+        },
+        {
+          "run_id": 14,
+          "repetition": 1,
+          "workload": "order",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 115216
+        },
+        {
+          "run_id": 15,
+          "repetition": 1,
+          "workload": "order",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 115223
+        },
+        {
+          "run_id": 16,
+          "repetition": 1,
+          "workload": "order",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 115223
+        },
+        {
+          "run_id": 17,
+          "repetition": 1,
+          "workload": "order",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 115247
+        },
+        {
+          "run_id": 18,
+          "repetition": 1,
+          "workload": "order",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 115247
+        },
+        {
+          "run_id": 19,
+          "repetition": 1,
+          "workload": "mixed",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 115316
+        },
+        {
+          "run_id": 20,
+          "repetition": 1,
+          "workload": "mixed",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 115316
+        },
+        {
+          "run_id": 21,
+          "repetition": 1,
+          "workload": "mixed",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 115323
+        },
+        {
+          "run_id": 22,
+          "repetition": 1,
+          "workload": "mixed",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 115323
+        },
+        {
+          "run_id": 23,
+          "repetition": 1,
+          "workload": "mixed",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 115347
+        },
+        {
+          "run_id": 24,
+          "repetition": 1,
+          "workload": "mixed",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 115347
+        },
+        {
+          "run_id": 25,
+          "repetition": 2,
+          "workload": "point",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 215016
+        },
+        {
+          "run_id": 26,
+          "repetition": 2,
+          "workload": "point",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 215016
+        },
+        {
+          "run_id": 27,
+          "repetition": 2,
+          "workload": "point",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 215023
+        },
+        {
+          "run_id": 28,
+          "repetition": 2,
+          "workload": "point",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 215023
+        },
+        {
+          "run_id": 29,
+          "repetition": 2,
+          "workload": "point",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 215047
+        },
+        {
+          "run_id": 30,
+          "repetition": 2,
+          "workload": "point",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 215047
+        },
+        {
+          "run_id": 31,
+          "repetition": 2,
+          "workload": "join",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 215116
+        },
+        {
+          "run_id": 32,
+          "repetition": 2,
+          "workload": "join",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 215116
+        },
+        {
+          "run_id": 33,
+          "repetition": 2,
+          "workload": "join",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 215123
+        },
+        {
+          "run_id": 34,
+          "repetition": 2,
+          "workload": "join",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 215123
+        },
+        {
+          "run_id": 35,
+          "repetition": 2,
+          "workload": "join",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 215147
+        },
+        {
+          "run_id": 36,
+          "repetition": 2,
+          "workload": "join",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 215147
+        },
+        {
+          "run_id": 37,
+          "repetition": 2,
+          "workload": "order",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 215216
+        },
+        {
+          "run_id": 38,
+          "repetition": 2,
+          "workload": "order",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 215216
+        },
+        {
+          "run_id": 39,
+          "repetition": 2,
+          "workload": "order",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 215223
+        },
+        {
+          "run_id": 40,
+          "repetition": 2,
+          "workload": "order",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 215223
+        },
+        {
+          "run_id": 41,
+          "repetition": 2,
+          "workload": "order",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 215247
+        },
+        {
+          "run_id": 42,
+          "repetition": 2,
+          "workload": "order",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 215247
+        },
+        {
+          "run_id": 43,
+          "repetition": 2,
+          "workload": "mixed",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 215316
+        },
+        {
+          "run_id": 44,
+          "repetition": 2,
+          "workload": "mixed",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 215316
+        },
+        {
+          "run_id": 45,
+          "repetition": 2,
+          "workload": "mixed",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 215323
+        },
+        {
+          "run_id": 46,
+          "repetition": 2,
+          "workload": "mixed",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 215323
+        },
+        {
+          "run_id": 47,
+          "repetition": 2,
+          "workload": "mixed",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 215347
+        },
+        {
+          "run_id": 48,
+          "repetition": 2,
+          "workload": "mixed",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 215347
+        },
+        {
+          "run_id": 49,
+          "repetition": 3,
+          "workload": "point",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 315016
+        },
+        {
+          "run_id": 50,
+          "repetition": 3,
+          "workload": "point",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 315016
+        },
+        {
+          "run_id": 51,
+          "repetition": 3,
+          "workload": "point",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 315023
+        },
+        {
+          "run_id": 52,
+          "repetition": 3,
+          "workload": "point",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 315023
+        },
+        {
+          "run_id": 53,
+          "repetition": 3,
+          "workload": "point",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 315047
+        },
+        {
+          "run_id": 54,
+          "repetition": 3,
+          "workload": "point",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 315047
+        },
+        {
+          "run_id": 55,
+          "repetition": 3,
+          "workload": "join",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 315116
+        },
+        {
+          "run_id": 56,
+          "repetition": 3,
+          "workload": "join",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 315116
+        },
+        {
+          "run_id": 57,
+          "repetition": 3,
+          "workload": "join",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 315123
+        },
+        {
+          "run_id": 58,
+          "repetition": 3,
+          "workload": "join",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 315123
+        },
+        {
+          "run_id": 59,
+          "repetition": 3,
+          "workload": "join",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 315147
+        },
+        {
+          "run_id": 60,
+          "repetition": 3,
+          "workload": "join",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 315147
+        },
+        {
+          "run_id": 61,
+          "repetition": 3,
+          "workload": "order",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 315216
+        },
+        {
+          "run_id": 62,
+          "repetition": 3,
+          "workload": "order",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 315216
+        },
+        {
+          "run_id": 63,
+          "repetition": 3,
+          "workload": "order",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 315223
+        },
+        {
+          "run_id": 64,
+          "repetition": 3,
+          "workload": "order",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 315223
+        },
+        {
+          "run_id": 65,
+          "repetition": 3,
+          "workload": "order",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 315247
+        },
+        {
+          "run_id": 66,
+          "repetition": 3,
+          "workload": "order",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 315247
+        },
+        {
+          "run_id": 67,
+          "repetition": 3,
+          "workload": "mixed",
+          "concurrency": 1,
+          "engine": "mysql",
+          "seed": 315316
+        },
+        {
+          "run_id": 68,
+          "repetition": 3,
+          "workload": "mixed",
+          "concurrency": 1,
+          "engine": "postgres",
+          "seed": 315316
+        },
+        {
+          "run_id": 69,
+          "repetition": 3,
+          "workload": "mixed",
+          "concurrency": 8,
+          "engine": "postgres",
+          "seed": 315323
+        },
+        {
+          "run_id": 70,
+          "repetition": 3,
+          "workload": "mixed",
+          "concurrency": 8,
+          "engine": "mysql",
+          "seed": 315323
+        },
+        {
+          "run_id": 71,
+          "repetition": 3,
+          "workload": "mixed",
+          "concurrency": 32,
+          "engine": "mysql",
+          "seed": 315347
+        },
+        {
+          "run_id": 72,
+          "repetition": 3,
+          "workload": "mixed",
+          "concurrency": 32,
+          "engine": "postgres",
+          "seed": 315347
+        }
+      ]
+    },
+    "rotation": "Alternate first engine for every paired block in repetition, workload point/join/order/mixed, then concurrency 1/8/32 order. Pair seed = 15015 + repetition*100000 + workload_index*100 + concurrency.",
+    "registered_at_utc": "2026-12-15T06:38:41.856590+00:00",
+    "criteria": "Smoke requires all 16 cells, zero errors, matching inputs, integrity and independent recomputation. Full requires 72 unique cells, bounded shutdown, matching inputs, intact raw data and write integrity; operation errors retained and reported.",
+    "cells": 72,
+    "frozen_at_utc": "2026-12-15T07:10:35.254451+00:00",
+    "source_sha256": {
+      "scripts/run-matrix.sh": "075f6779f137b23a4a10af9b01672e4272cc5f97f4a622330eda858e6336816e",
+      "scripts/plan.py": "f4d61b9e7280bc7cd18f5d825cc6cb009a8c9bef4dfae660bf7c5d267d510de1",
+      "harness/main.go": "b6e1024f6efb34d261fa13472cb63fe4708e760aec3ccc203a89a2c531a9cce3",
+      "harness/go.mod": "228315664812eadf5b35942a4dcb00452be01551fcccebbf766694196a4b7b83",
+      "harness/go.sum": "09d31654636ea316e2dfbc29471c820c018319f2aaaefa9a68cfad37f10716b6",
+      "compose.yaml": "c9f7e26106ddc9d9bca086cf9b878d27e60b276cb094240f6c6e9bb4ae0bf3cd",
+      "mysql/Dockerfile": "5b00e2c7c7c5425e330e9247c07306a9b38948c9f08887db208194d8f3f71686",
+      "mysql/entrypoint.sh": "1e89288603764a0b29ba754cd33376b3cb3bfaf322c5a5cd1630dfbf80a5a8b4"
+    }
+  },
+  "matrix_frozen": true,
+  "statistics_policy": "ANALYZE all seven tables after seed and at preflight for both engines, before plans and smoke/full. No forced plans or changes to query semantics.",
+  "smoke_gate": "passed",
+  "image_provenance": {
+    "postgres": {
+      "tag": "postgres:19.0",
+      "digest": "sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e",
+      "image_id": "sha256:d4bc84774caeb69f85d1453368c340824392d6ca9bca20ba8594b7f47ffa39e2"
+    },
+    "mysql": {
+      "server": "Oracle MySQL Community Server 9.7.4.1",
+      "package_version": "9.7.4.1-1debian13",
+      "base_image": "debian:13-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
+      "apt_signing_fingerprint": "BCA43417C3B485DD128EC6D4B7B3B788A8D3785C",
+      "apt_index_sha256": "77a5be61352e8dcb3c4aa775508da5661780e97fabb16451a555536ebb7d378e",
+      "image_reference": "art015/mysql:9.7.4.1-debian13-r2",
+      "image_id": "sha256:9e5e0fac0ed1b51eea6f585babe6d9b5fdc2ea3af2ae82b5a4add638f6e7d311",
+      "image_archive_sha256": "a5c33bba45419085a4c47a7ec15a21f1f348fa17e1c48fbddca666c87c0e35e0",
+      "settings": {
+        "container_aware": "ON",
+        "innodb_numa_interleave": "OFF",
+        "transaction_isolation": "READ COMMITTED",
+        "innodb_flush_log_at_trx_commit": "1",
+        "innodb_doublewrite": "ON"
+      }
+    }
+  },
+  "environment": {
+    "architecture": "x86_64",
+    "virtual_cpus": 4,
+    "memory_gib_approx": 8,
+    "database_cpus": "0-1",
+    "client_cpu": "2-3",
+    "database_memory_limit": "2 GiB",
+    "storage": "ext4 on virtual machine; Docker overlay2 with named volumes",
+    "shared_host": true
+  },
+  "excluded_smoke": "First smoke was interrupted for stale optimizer statistics. Smoke-02 passed, but client CPU headroom at 32 clients was limited; the client CPU set was expanded and smoke-03 repeated. Its partial raw evidence remains in the private editorial package."
+}

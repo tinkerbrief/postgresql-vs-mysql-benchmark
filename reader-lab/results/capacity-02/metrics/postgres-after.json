@@ -1,0 +1,14 @@
+{
+  "captured_at_utc": "2026-12-15T06:59:13.884556+00:00",
+  "stage": "capacity_postgres_after",
+  "mem_available_bytes": 4317908992,
+  "minimum_mem_available_bytes": 1073741824,
+  "disk_free_bytes": 93483536384,
+  "minimum_disk_free_bytes": 21474836480,
+  "load_average_1_5_15": [
+    0.87255859375,
+    2.1494140625,
+    1.80224609375
+  ],
+  "passed": true
+}

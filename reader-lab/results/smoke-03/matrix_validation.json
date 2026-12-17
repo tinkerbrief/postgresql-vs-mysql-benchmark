@@ -1,0 +1,227 @@
+{
+  "passed": true,
+  "matrix": {
+    "expected_cells": 16,
+    "observed_summary_files": 16,
+    "repetitions": 1,
+    "engines": [
+      "postgres",
+      "mysql"
+    ],
+    "workloads": [
+      "join",
+      "mixed",
+      "order",
+      "point"
+    ],
+    "concurrency": [
+      1,
+      8
+    ]
+  },
+  "engine_versions": {
+    "postgres": [
+      "PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+    ],
+    "mysql": [
+      "9.7.4"
+    ]
+  },
+  "completed_cells": [
+    {
+      "file": "mysql_join_c1_r1_run6_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 6
+    },
+    {
+      "file": "mysql_join_c8_r1_run7_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 7
+    },
+    {
+      "file": "mysql_mixed_c1_r1_run14_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 14
+    },
+    {
+      "file": "mysql_mixed_c8_r1_run15_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 15
+    },
+    {
+      "file": "mysql_order_c1_r1_run10_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 10
+    },
+    {
+      "file": "mysql_order_c8_r1_run11_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 11
+    },
+    {
+      "file": "mysql_point_c1_r1_run2_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 2
+    },
+    {
+      "file": "mysql_point_c8_r1_run3_summary.json",
+      "key": [
+        1,
+        "mysql",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 3
+    },
+    {
+      "file": "postgres_join_c1_r1_run5_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "join",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 5
+    },
+    {
+      "file": "postgres_join_c8_r1_run8_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "join",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 8
+    },
+    {
+      "file": "postgres_mixed_c1_r1_run13_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "mixed",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 13
+    },
+    {
+      "file": "postgres_mixed_c8_r1_run16_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "mixed",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 16
+    },
+    {
+      "file": "postgres_order_c1_r1_run9_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "order",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 9
+    },
+    {
+      "file": "postgres_order_c8_r1_run12_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "order",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 12
+    },
+    {
+      "file": "postgres_point_c1_r1_run1_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "point",
+        1
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 1
+    },
+    {
+      "file": "postgres_point_c8_r1_run4_summary.json",
+      "key": [
+        1,
+        "postgres",
+        "point",
+        8
+      ],
+      "status": "completed",
+      "errors": 0,
+      "run_id": 4
+    }
+  ],
+  "cells_with_errors": [],
+  "problems": [],
+  "note": "A passing structural matrix report does not remove or excuse counted operation errors; classify them separately."
+}

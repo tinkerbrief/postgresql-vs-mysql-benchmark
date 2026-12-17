@@ -1,0 +1,80 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "mysql",
+  "server_version": "9.7.4",
+  "run_id": 7,
+  "repetition": 1,
+  "workload": "join",
+  "seed": 115123,
+  "concurrency": 8,
+  "isolation": "READ-COMMITTED",
+  "warmup_seconds": 10,
+  "warmup_counts": {
+    "join_aggregation": {
+      "started": 60053,
+      "successful_in_window": 60045,
+      "late_success": 8,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 10,
+  "actual_measurement_window_seconds": 10,
+  "shutdown_wait_ms": 0.784506,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T07:04:52.834683022Z",
+  "stopped_at_utc": "2026-12-15T07:05:02.834683022Z",
+  "status": "completed",
+  "classes": {
+    "join_aggregation": {
+      "counts": {
+        "started": 58096,
+        "successful_in_window": 58088,
+        "late_success": 8,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 58088
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 1.285414,
+        "p95_ms": 2.310703,
+        "p99_ms": 3.372851,
+        "min_ms": 0.370307,
+        "max_ms": 15.555249
+      },
+      "successful_ops_per_sec": 5808.8
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 58096,
+      "successful_in_window": 58088,
+      "late_success": 8,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 58088
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 1.285414,
+      "p95_ms": 2.310703,
+      "p99_ms": 3.372851,
+      "min_ms": 0.370307,
+      "max_ms": 15.555249
+    },
+    "successful_ops_per_sec": 5808.8
+  },
+  "write_integrity": {
+    "expected_committed_orders": 0,
+    "observed_orders": 0,
+    "observed_items": 0,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/smoke-03/raw/mysql_join_c8_r1_run7_events.csv.gz"
+}

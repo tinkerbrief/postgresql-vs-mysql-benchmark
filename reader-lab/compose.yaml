@@ -1,0 +1,68 @@
+services:
+  postgres:
+    image: "${PG_IMAGE:?set exact PostgreSQL tag and sha256 digest in .env.lab}"
+    container_name: art015-postgres
+    restart: "no"
+    cpuset: "${DB_CPUSET:?set database CPU set after host preflight}"
+    mem_limit: "${DB_MEMORY:?set database memory limit after host preflight}"
+    stop_grace_period: 30s
+    command:
+      - "-c"
+      - "fsync=on"
+      - "-c"
+      - "synchronous_commit=on"
+      - "-c"
+      - "default_transaction_isolation=read committed"
+      - "-c"
+      - "max_connections=${MAX_CONNECTIONS:?set a shared connection limit}"
+    environment:
+      POSTGRES_DB: art015_lab
+      POSTGRES_USER: art015
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?set a dedicated lab password}"
+    ports:
+      - "127.0.0.1:35432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U art015 -d art015_lab"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+
+  mysql:
+    image: "${MYSQL_IMAGE:?set locally built pinned MySQL image in .env.lab}"
+    pull_policy: never
+    container_name: art015-mysql-debian13
+    restart: "no"
+    cpuset: "${DB_CPUSET:?set database CPU set after host preflight}"
+    mem_limit: "${DB_MEMORY:?set database memory limit after host preflight}"
+    stop_grace_period: 30s
+    command:
+      - "--bind-address=0.0.0.0"
+      - "--port=3306"
+      - "--transaction-isolation=READ-COMMITTED"
+      - "--innodb-flush-log-at-trx-commit=1"
+      - "--innodb-doublewrite=ON"
+      - "--container-aware=ON"
+      - "--innodb-numa-interleave=OFF"
+      - "--max-connections=${MAX_CONNECTIONS:?set a shared connection limit}"
+    environment:
+      MYSQL_DATABASE: art015_lab
+      MYSQL_USER: art015
+      MYSQL_PASSWORD: "${MYSQL_PASSWORD:?set a dedicated lab password}"
+      MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD:?set a dedicated lab root password}"
+    ports:
+      - "127.0.0.1:33306:3306"
+    volumes:
+      - mysqldata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uart015 -p\"$${MYSQL_PASSWORD}\" --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+
+volumes:
+  pgdata:
+    name: art015_pgdata19
+  mysqldata:
+    name: art015_mysqldata97deb_r2

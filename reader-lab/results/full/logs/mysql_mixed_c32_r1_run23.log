@@ -1,0 +1,9 @@
+2026/12/15 07:45:19.191461 warmup start engine=mysql workload=mixed concurrency=32 duration=20s
+2026/12/15 07:45:29.220320 measurement progress engine=mysql workload=mixed elapsed=10s
+2026/12/15 07:45:40.680084 measurement start engine=mysql workload=mixed concurrency=32 duration=1m0s
+2026/12/15 07:45:50.680267 measurement progress engine=mysql workload=mixed elapsed=10s
+2026/12/15 07:46:00.680303 measurement progress engine=mysql workload=mixed elapsed=20s
+2026/12/15 07:46:10.680186 measurement progress engine=mysql workload=mixed elapsed=30s
+2026/12/15 07:46:20.680344 measurement progress engine=mysql workload=mixed elapsed=40s
+2026/12/15 07:46:30.680179 measurement progress engine=mysql workload=mixed elapsed=50s
+2026/12/15 07:46:42.977497 measurement end engine=mysql workload=mixed status=completed success=184307 errors=0 throughput=3071.78 ops/s

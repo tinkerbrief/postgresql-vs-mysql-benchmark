@@ -1,0 +1,14 @@
+{
+  "captured_at_utc": "2026-12-15T06:44:06.739008+00:00",
+  "stage": "analyze_mysql",
+  "mem_available_bytes": 4332752896,
+  "minimum_mem_available_bytes": 3221225472,
+  "disk_free_bytes": 93490675712,
+  "minimum_disk_free_bytes": 21474836480,
+  "load_average_1_5_15": [
+    1.552734375,
+    1.66845703125,
+    0.8857421875
+  ],
+  "passed": true
+}

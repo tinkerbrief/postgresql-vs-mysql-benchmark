@@ -1,0 +1,80 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "mysql",
+  "server_version": "9.7.4",
+  "run_id": 10,
+  "repetition": 1,
+  "workload": "order",
+  "seed": 115216,
+  "concurrency": 1,
+  "isolation": "READ-COMMITTED",
+  "warmup_seconds": 10,
+  "warmup_counts": {
+    "durable_order_transaction": {
+      "started": 2646,
+      "successful_in_window": 2645,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 10,
+  "actual_measurement_window_seconds": 10,
+  "shutdown_wait_ms": 2.183768,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T07:06:24.921387691Z",
+  "stopped_at_utc": "2026-12-15T07:06:34.921387691Z",
+  "status": "completed",
+  "classes": {
+    "durable_order_transaction": {
+      "counts": {
+        "started": 2593,
+        "successful_in_window": 2592,
+        "late_success": 1,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 2592
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 3.667397,
+        "p95_ms": 4.962753,
+        "p99_ms": 7.448078,
+        "min_ms": 2.766341,
+        "max_ms": 21.764839
+      },
+      "successful_ops_per_sec": 259.2
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 2593,
+      "successful_in_window": 2592,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 2592
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 3.667397,
+      "p95_ms": 4.962753,
+      "p99_ms": 7.448078,
+      "min_ms": 2.766341,
+      "max_ms": 21.764839
+    },
+    "successful_ops_per_sec": 259.2
+  },
+  "write_integrity": {
+    "expected_committed_orders": 2593,
+    "observed_orders": 2593,
+    "observed_items": 7779,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/smoke-03/raw/mysql_order_c1_r1_run10_events.csv.gz"
+}

@@ -1,0 +1,36 @@
+{
+  "harness_version": "0.1.0",
+  "go_version": "go1.27.1",
+  "drivers": {
+    "github.com/go-sql-driver/mysql": "v1.10.2",
+    "github.com/jackc/pgx/v5": "v5.13.0"
+  },
+  "captured_at_utc": "2026-12-15T08:26:36.838128968Z",
+  "engine": "mysql",
+  "database": "art015_lab",
+  "server_version": "9.7.4",
+  "session_isolation": "READ-COMMITTED",
+  "settings": {
+    "container_aware": "ON",
+    "innodb_adaptive_hash_index": "OFF",
+    "innodb_autoinc_lock_mode": "2",
+    "innodb_buffer_pool_size": "134217728",
+    "innodb_doublewrite": "ON",
+    "innodb_flush_log_at_timeout": "1",
+    "innodb_flush_log_at_trx_commit": "1",
+    "innodb_flush_method": "O_DIRECT",
+    "innodb_flush_sync": "ON",
+    "innodb_io_capacity": "10000",
+    "innodb_log_buffer_size": "67108864",
+    "innodb_numa_interleave": "OFF",
+    "innodb_page_size": "16384",
+    "innodb_redo_log_capacity": "104857600",
+    "innodb_stats_persistent": "ON",
+    "log_bin": "ON",
+    "max_connections": "40",
+    "performance_schema": "ON",
+    "sync_binlog": "1",
+    "transaction_isolation": "READ-COMMITTED",
+    "version_comment": "MySQL Community Server - GPL"
+  }
+}

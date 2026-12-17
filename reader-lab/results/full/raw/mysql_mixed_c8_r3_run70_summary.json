@@ -1,0 +1,108 @@
+{
+  "harness_version": "0.1.0",
+  "engine": "mysql",
+  "server_version": "9.7.4",
+  "run_id": 70,
+  "repetition": 3,
+  "workload": "mixed",
+  "seed": 315323,
+  "concurrency": 8,
+  "isolation": "READ-COMMITTED",
+  "warmup_seconds": 20,
+  "warmup_counts": {
+    "durable_order_transaction": {
+      "started": 17487,
+      "successful_in_window": 17480,
+      "late_success": 7,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    },
+    "point_read": {
+      "started": 41023,
+      "successful_in_window": 41022,
+      "late_success": 1,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 0
+    }
+  },
+  "configured_measurement_seconds": 60,
+  "actual_measurement_window_seconds": 60,
+  "shutdown_wait_ms": 3.773377,
+  "shutdown_bounded": true,
+  "interrupted": false,
+  "started_at_utc": "2026-12-15T08:57:37.639215753Z",
+  "stopped_at_utc": "2026-12-15T08:58:37.639215753Z",
+  "status": "completed",
+  "classes": {
+    "durable_order_transaction": {
+      "counts": {
+        "started": 48079,
+        "successful_in_window": 48072,
+        "late_success": 7,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 48072
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 7.481686,
+        "p95_ms": 13.606733,
+        "p99_ms": 22.393624,
+        "min_ms": 3.009652,
+        "max_ms": 117.642956
+      },
+      "successful_ops_per_sec": 801.2
+    },
+    "point_read": {
+      "counts": {
+        "started": 112830,
+        "successful_in_window": 112829,
+        "late_success": 1,
+        "failed": 0,
+        "late_failed": 0,
+        "timed_out_or_canceled": 0,
+        "latency_samples": 112829
+      },
+      "successful_in_window_latency_ms": {
+        "p50_ms": 0.55132,
+        "p95_ms": 1.301117,
+        "p99_ms": 2.393498,
+        "min_ms": 0.182832,
+        "max_ms": 23.35061
+      },
+      "successful_ops_per_sec": 1880.4833333333333
+    }
+  },
+  "total": {
+    "counts": {
+      "started": 160909,
+      "successful_in_window": 160901,
+      "late_success": 8,
+      "failed": 0,
+      "late_failed": 0,
+      "timed_out_or_canceled": 0,
+      "latency_samples": 160901
+    },
+    "successful_in_window_latency_ms": {
+      "p50_ms": 0.714199,
+      "p95_ms": 9.919675,
+      "p99_ms": 15.463673,
+      "min_ms": 0.182832,
+      "max_ms": 117.642956
+    },
+    "successful_ops_per_sec": 2681.6833333333334
+  },
+  "write_integrity": {
+    "expected_committed_orders": 48079,
+    "observed_orders": 48079,
+    "observed_items": 144237,
+    "malformed_orders": 0,
+    "inventory_mismatches": 0,
+    "passed": true
+  },
+  "raw_events_gzip": "results/full/raw/mysql_mixed_c8_r3_run70_events.csv.gz"
+}

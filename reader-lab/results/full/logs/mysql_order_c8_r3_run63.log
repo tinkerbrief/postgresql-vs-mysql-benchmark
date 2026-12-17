@@ -1,0 +1,9 @@
+2026/12/15 08:46:36.688572 warmup start engine=mysql workload=order concurrency=8 duration=20s
+2026/12/15 08:46:46.695336 measurement progress engine=mysql workload=order elapsed=10s
+2026/12/15 08:46:58.153516 measurement start engine=mysql workload=order concurrency=8 duration=1m0s
+2026/12/15 08:47:08.153570 measurement progress engine=mysql workload=order elapsed=10s
+2026/12/15 08:47:18.153590 measurement progress engine=mysql workload=order elapsed=20s
+2026/12/15 08:47:28.153834 measurement progress engine=mysql workload=order elapsed=30s
+2026/12/15 08:47:38.153602 measurement progress engine=mysql workload=order elapsed=40s
+2026/12/15 08:47:48.153661 measurement progress engine=mysql workload=order elapsed=50s
+2026/12/15 08:48:00.045252 measurement end engine=mysql workload=order status=completed success=57171 errors=0 throughput=952.85 ops/s
