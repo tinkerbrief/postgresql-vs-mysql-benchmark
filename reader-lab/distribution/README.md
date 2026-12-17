@@ -16,12 +16,17 @@ sha256sum -c SHA256SUMS.events
 
 Alternatively, download the 15 ZIP parts independently and run `python3 distribution/fetch_events.py --parts-dir /path/to/parts`. The fetcher verifies each ZIP SHA-256 and every extracted event hash before installing the event files. It refuses unknown, duplicate or unsafe archive paths and refuses to overwrite a different existing file. Python 3.11 or later is required.
 
-The planned independent mirror is the dedicated TinkerBrief organization repository `postgresql-vs-mysql-benchmark`. GitHub Releases are the proposed destination for identical event ZIP parts if the owner approves the public mirror. The release URL is not yet live; use the original source until it is verified. After publication, pass the verified release asset base URL to `--base-url` to retrieve the same hashes from the mirror. No Git LFS or paid storage is assumed.
+The public mirror is [GitHub Release v1.0.0](https://github.com/tinkerbrief/postgresql-vs-mysql-benchmark/releases/tag/v1.0.0). All 15 event ZIP parts and the reader lab ZIP have matching SHA-256 digests. To retrieve the same original event archives from GitHub instead of the website:
+
+```sh
+python3 distribution/fetch_events.py --base-url https://github.com/tinkerbrief/postgresql-vs-mysql-benchmark/releases/download/v1.0.0/
+sha256sum -c SHA256SUMS.events
+```
+
+No Git LFS or paid storage is used.
 
 Follow the original [README](../README.md) for evidence verification and isolated lab reproduction. The original README describes the companion archive generically; the actual published download is split into 15 ZIP parts. This is the same experiment, not two independent benchmark studies.
 
-## Proposed article copy (after public mirror verification)
+## Published article and repository
 
-> Download the original benchmark package and raw event archives directly from TinkerBrief, or browse the same benchmark source, methodology, results and mirrored evidence on the TinkerBrief Benchmark Lab on GitHub.
-
-Keep existing downloads and canonical URL intact. Add the GitHub link only after its final public path and release assets are verified, and repeat saved-editor Yoast and public rendering QA.
+The [article](https://tinkerbrief.com/postgresql-vs-mysql/) links to the public repository and release alongside the original downloads. Use the [result-to-source map](RESULT-SOURCES.md) and [run source index](run-source-index.csv) to trace each reported result to its raw event archive.
