@@ -16,7 +16,7 @@ This is the same recorded experiment as the article, not an independent second s
 | Recompute article tables from raw data | [Verified tables](reader-lab/review/qa-2026-12-17/article-tables.md) and [analysis scripts](reader-lab/analysis/) |
 | Examine experiment versions, parity, exclusions and setup | [Run manifest](reader-lab/run-manifest.json), [original methodology](reader-lab/README.md) |
 | Get the raw data | [Download and verify all 15 event archives](reader-lab/distribution/README.md) |
-| Audit the release candidate | [QA report](reader-lab/review/qa-2026-12-17/QA.md) |
+| Audit the release | [QA report](reader-lab/review/qa-2026-12-17/QA.md) |
 
 ## Verify the original recorded data
 
@@ -38,10 +38,10 @@ The original benchmark used Go 1.27.1. For a new run use a current supported pat
 
 ## Dataset downloads
 
-The website is the current verified origin. The planned GitHub Release mirrors the same 15 ZIP parts and original reader lab ZIP byte-for-byte. Until release assets and public links are verified, use the original article. Raw files are not committed to the Git tree to avoid permanently inflating clones.
+The website is the original source. [GitHub Release v1.0.0](https://github.com/tinkerbrief/postgresql-vs-mysql-benchmark/releases/tag/v1.0.0) mirrors the 15 event ZIP parts and original reader lab ZIP byte-for-byte, with release checksums for verification. Raw files are not committed to the Git tree to avoid permanently inflating clones.
 
 ## Licensing
 
 Original TinkerBrief code: [MIT](LICENSE). Original synthetic data, measured results and evidence: [CC BY 4.0](DATA-LICENSE.md). Third-party dependencies retain their licenses; see [dependency inventory](reader-lab/distribution/DEPENDENCIES.md). Cite the canonical article and source run IDs when reusing results.
 
-Private review candidate. No public release yet.
+Public release: [v1.0.0](https://github.com/tinkerbrief/postgresql-vs-mysql-benchmark/releases/tag/v1.0.0).
